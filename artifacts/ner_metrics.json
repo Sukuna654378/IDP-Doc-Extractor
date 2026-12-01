@@ -1,0 +1,44 @@
+{
+  "LSTM_NER": {
+    "params": 5252487,
+    "overall_precision": 61.63,
+    "overall_recall": 65.19,
+    "overall_f1": 63.36,
+    "french_f1": 62.65,
+    "arabic_f1": 64.16,
+    "entity_f1": {
+      "PER": 67.18,
+      "ORG": 59.26,
+      "LOC": 63.39
+    },
+    "latency_ms_per_sentence": 0.055
+  },
+  "BiGRU_NER": {
+    "params": 5251527,
+    "overall_precision": 74.85,
+    "overall_recall": 74.62,
+    "overall_f1": 74.74,
+    "french_f1": 72.47,
+    "arabic_f1": 77.4,
+    "entity_f1": {
+      "PER": 77.98,
+      "ORG": 70.06,
+      "LOC": 75.64
+    },
+    "latency_ms_per_sentence": 0.0628
+  },
+  "BiLSTM_NER": {
+    "params": 5294151,
+    "overall_precision": 72.32,
+    "overall_recall": 75.05,
+    "overall_f1": 73.66,
+    "french_f1": 71.45,
+    "arabic_f1": 76.29,
+    "entity_f1": {
+      "PER": 76.48,
+      "ORG": 69.1,
+      "LOC": 74.88
+    },
+    "latency_ms_per_sentence": 0.0772
+  }
+}

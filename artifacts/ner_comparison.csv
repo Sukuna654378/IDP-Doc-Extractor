@@ -1,0 +1,4 @@
+Model,Params,Overall F1 (%),French F1 (%),Arabic F1 (%),Precision (%),Recall (%),Latency (ms)
+LSTM_NER,5252487,63.36,62.65,64.16,61.63,65.19,0.055
+BiGRU_NER,5251527,74.74,72.47,77.4,74.85,74.62,0.0628
+BiLSTM_NER,5294151,73.66,71.45,76.29,72.32,75.05,0.0772

@@ -1,0 +1,14 @@
+{
+  "Custom_ArabicCNN": {
+    "params": 159868,
+    "test_accuracy": 93.61,
+    "test_macro_f1": 93.65,
+    "latency_ms_per_sample": 3.2445
+  },
+  "MobileNetV2_Transfer": {
+    "params": 2293852,
+    "test_accuracy": 62.82,
+    "test_macro_f1": 62.86,
+    "latency_ms_per_sample": 6.5077
+  }
+}

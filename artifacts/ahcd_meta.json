@@ -1,0 +1,39 @@
+{
+  "num_classes": 28,
+  "img_size": 32,
+  "class_names": [
+    "أ (Alef)",
+    "ب (Beh)",
+    "ت (Teh)",
+    "ث (Theh)",
+    "ج (Jeem)",
+    "ح (Hah)",
+    "خ (Khah)",
+    "د (Dal)",
+    "ذ (Thal)",
+    "ر (Reh)",
+    "ز (Zain)",
+    "س (Seen)",
+    "ش (Sheen)",
+    "ص (Sad)",
+    "ض (Dad)",
+    "ط (Tah)",
+    "ظ (Zah)",
+    "ع (Ain)",
+    "غ (Ghain)",
+    "ف (Feh)",
+    "ق (Qaf)",
+    "ك (Kaf)",
+    "ل (Lam)",
+    "م (Meem)",
+    "ن (Noon)",
+    "ه (Heh)",
+    "و (Waw)",
+    "ي (Yeh)"
+  ],
+  "splits": {
+    "train": 11760,
+    "val": 2520,
+    "test": 2520
+  }
+}
